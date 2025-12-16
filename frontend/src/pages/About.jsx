@@ -5,9 +5,9 @@ import professionalService from "../assets/professionalService.avif";
 import uniqueDestinations from "../assets/uniqueDestinations.webp";
 import affordablePrices from "../assets/affordablePrices.webp";
 import aboutBanner from "../assets/aboutBanner.avif";
-import franceTrip from "../assets/francetrip.png";
-import indiaTrip from "../assets/indiatrip.png";
-import indonesiaTrip from "../assets/indonesiatrip.png";
+import franceTrip from "../assets/franceTrip.png";
+import indiaTrip from "../assets/indiaTrip.png";
+import indonesiaTrip from "../assets/indonesiaTrip.png";
 
 const fadeIn = {
   hidden: { opacity: 0 },
